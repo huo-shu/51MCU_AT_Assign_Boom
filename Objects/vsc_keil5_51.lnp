@@ -1,0 +1,4 @@
+".\Objects\STARTUP.obj",
+".\Objects\hello.obj" 
+TO ".\Objects\vsc_keil5_51" 
+PRINT(".\Listings\vsc_keil5_51.m51") RAMSIZE(256) 
